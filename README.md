@@ -15,10 +15,6 @@ For Windows 8, 10, 11: 📌
 For Windows 7 and later:
 ## *iex ((New-Object Net.WebClient).DownloadString('https://get.activated.win'))*  
 
-
-Script not launching❓Click here for info.
-The activation menu will appear. Choose the green-highlighted options to activate Windows or Office.
-
 Done!
 
 
